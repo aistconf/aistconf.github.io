@@ -10,4 +10,14 @@ toc: true
 toc_sticky: true
 ---
 
-TBA
+## Data Analysis and Machine Learning
+
+**TopGen-IC: Inter-Class Cross-Persistent Homology Features for Time-Series Classification**
+
+Alexander Mironenko, Evgeny Burnaev, Serguei Barannikov
+
+## Natural Language Processing
+
+**A Russian-Kazakh Neural Machine Translation System for Low-Resource Translation**
+
+Anna Lebedeva
