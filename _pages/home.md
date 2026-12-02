@@ -17,6 +17,9 @@ Join our <a href="https://t.me/+RK3hR9_UClkoFHc2">telegram chat.</a>
 
 <h2>News</h2>
 
+**December 2, 2026.** The AIST 2026 Best Paper Awards have been announced. [See the winners](/program/best/).
+{: .notice--info}
+
 **October 14, 2026.** The AIST 2026 proceedings are now available: [Springer LNCS](https://link.springer.com/book/9783032415455).
 {: .notice--info}
 
